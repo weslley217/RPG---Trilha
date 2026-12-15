@@ -1,13 +1,10 @@
 import { createClient } from '@supabase/supabase-js';
 
-const fallbackUrl = 'https://hmqznjjfzllkxeqqjrzm.supabase.co';
-const fallbackAnonKey = 'sb_publishable_iqgn7xc6giRLAFEKiDfnHA_rzkErpeH';
-
-const supabaseUrl = import.meta.env.VITE_SUPABASE_URL || fallbackUrl;
-const supabaseAnonKey = import.meta.env.VITE_SUPABASE_ANON_KEY || fallbackAnonKey;
+const supabaseUrl = (import.meta.env.VITE_SUPABASE_URL as string | undefined)?.trim();
+const supabaseAnonKey = (import.meta.env.VITE_SUPABASE_ANON_KEY as string | undefined)?.trim();
 
 if (!supabaseUrl || !supabaseAnonKey) {
-    throw new Error('Configuração do Supabase ausente. Defina VITE_SUPABASE_URL e VITE_SUPABASE_ANON_KEY.');
+    throw new Error('Configuracao do Supabase ausente. Defina VITE_SUPABASE_URL e VITE_SUPABASE_ANON_KEY no arquivo .env local (veja .env.example).');
 }
 
 export const supabase = createClient(supabaseUrl, supabaseAnonKey, {
@@ -16,4 +13,3 @@ export const supabase = createClient(supabaseUrl, supabaseAnonKey, {
         autoRefreshToken: false,
     },
 });
-

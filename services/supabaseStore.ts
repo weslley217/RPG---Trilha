@@ -590,6 +590,10 @@ export const loadOrSeedUsers = async (): Promise<User[]> => {
         return [...rows, ...((insertedRows || []) as DbUserRow[])].map(normalizeUserRow);
     }
 
+    if (initialUsers.length === 0) {
+        return [];
+    }
+
     const seedRows = initialUsers.map(user => ({
         id: user.id,
         username: user.username,

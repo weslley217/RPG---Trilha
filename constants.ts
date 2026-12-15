@@ -1,12 +1,8 @@
 ﻿import { User, Role, Character, Attribute, Proficiency, Technique, TechniqueType, TechniqueLevel, Equipment } from './types';
 
-export const initialUsers: User[] = [
-    { id: 'master01', username: 'mestre', role: Role.MASTER, password: 'mestre01' },
-    { id: 'player04', username: 'Jhuans', role: Role.PLAYER, password: 'resplandecido' },
-    { id: 'player05', username: 'Ozy', role: Role.PLAYER, password: 'kamar' },
-    { id: 'player06', username: 'coruja_gay', role: Role.PLAYER, password: 'pelorei' },
-    { id: 'player07', username: 'gabriel', role: Role.PLAYER, password: 'sandman' },
-];
+// Nenhum usuario padrao e semeado pelo codigo. Crie acessos pela tela de
+// cadastro do app ou fora do repositorio, com senhas definidas localmente.
+export const initialUsers: User[] = [];
 
 export const ATTRIBUTE_LABELS: Record<Attribute, string> = {
     [Attribute.Corpo]: 'Corpo',

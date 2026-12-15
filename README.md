@@ -19,7 +19,7 @@ VITE_SUPABASE_ANON_KEY=sua-anon-key
 ```
 
 Observacoes:
-- O script ja insere os usuarios base.
+- Nenhum usuario padrao e criado pelo codigo: crie o acesso pela tela de cadastro do app, com senha definida por voce. Nunca versione senhas reais.
 - A persistencia da campanha foi segmentada em tabelas separadas (`campaign_meta`, `campaign_characters`, `campaign_equipment`, `campaign_bestiary_monsters`, `campaign_bestiary_notes`) para reduzir payload em tempo real.
 - O app mantem fallback para `campaign_states` e migra automaticamente os dados legados para o modelo novo quando as tabelas segmentadas existem.
 
