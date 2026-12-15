@@ -11,11 +11,11 @@ Projeto React + TypeScript com persistencia em Supabase para usuarios, estado da
 
 1. Abra o SQL Editor do seu projeto Supabase.
 2. Execute o script `supabase/schema.sql` (inclui tabelas + bucket `rpg-images` para upload de imagens).
-3. Crie um arquivo `.env.local` na raiz do projeto com:
+3. Copie `.env.example` para `.env.local` e preencha com os dados do seu projeto Supabase (nunca commite valores reais):
 
 ```env
-VITE_SUPABASE_URL=https://hmqznjjfzllkxeqqjrzm.supabase.co
-VITE_SUPABASE_ANON_KEY=sb_publishable_iqgn7xc6giRLAFEKiDfnHA_rzkErpeH
+VITE_SUPABASE_URL=https://seu-projeto.supabase.co
+VITE_SUPABASE_ANON_KEY=sua-anon-key
 ```
 
 Observacoes:
